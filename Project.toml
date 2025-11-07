@@ -2,3 +2,11 @@ name = "ExamplePkg"
 uuid = "20584201-376d-4d59-9e6b-18e4154f936e"
 authors = ["Nolan-McPhaul <nfm5559@psu.edu>"]
 version = "0.1.0"
+
+[deps]
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[compat]
+Distributions = "0.25.122"
+Test = "1.11.0"
