@@ -1,0 +1,4 @@
+name = "ExamplePkg"
+uuid = "20584201-376d-4d59-9e6b-18e4154f936e"
+authors = ["Nolan-McPhaul <nfm5559@psu.edu>"]
+version = "0.1.0"
